@@ -1,0 +1,10 @@
+name: ara4668
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Bench Tools Guide — Interactive bench tools guide with educational guidance, myths and truths and FAQs (ARA 4668, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4668:
+    main: src/main.cr
